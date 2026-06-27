@@ -21,4 +21,8 @@ public class ProductController {
     public Product getProductById(@PathVariable Long id){
         return productService.getproductById(id);
     }
+    @GetMapping("/test")
+    public String testRedis(){
+        return productService.testRedis();
+    }
 }
